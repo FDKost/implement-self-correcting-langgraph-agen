@@ -1,0 +1,12 @@
+[project]
+name = "self_correcting_agent"
+version = "0.1.0"
+description = "Self-Correcting LangGraph Agent"
+requires-python = ">=3.10"
+dependencies = [
+    "langchain>=0.2.0",
+    "langgraph>=0.0.0",
+    "openai>=1.0.0",
+    "click>=8.0.0",
+    "typing-extensions>=4.0.0"
+]
